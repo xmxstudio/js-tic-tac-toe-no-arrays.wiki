@@ -5,7 +5,7 @@
 
 I just wanted to show that commonly held ideas of how things should be done aren't always the only way. Most people would use a multidimensional array such that you end up with something like board[0][0] is the top left spot and board[3][3] is the bottom right.  
 
-My version treats the 3x3 grid into a single string of named spots so that:
+My version treats the 3x3 grid as a single string of named spots so that:
 
  1 | 2 | 3  
 ---+---+---  
