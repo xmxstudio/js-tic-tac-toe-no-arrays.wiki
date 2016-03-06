@@ -7,11 +7,11 @@ I just wanted to show that commonly held ideas of how things should be done aren
 
 My version treats the 3x3 grid into a single string of named spots so that:
 
- 1 | 2 | 3
----+---+---
- 4 | 5 | 6
----+---+---
- 7 | 8 | 9
+` 1 | 2 | 3`
+`---+---+---`
+ `4 | 5 | 6`
+`---+---+---`
+ `7 | 8 | 9`
 
 becomes
 
